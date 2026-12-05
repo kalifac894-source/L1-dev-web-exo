@@ -1,0 +1,7 @@
+1-Le dossier de travail contient les fichiers. La zone de préparation recoit les fichiers avec git add. L'historique conserve les version avec git commit. 
+
+2-Git status permet de vérifier l'état des fichier avant et après git add.
+
+3-Le message permet de comprendre les modifications enregistrées. 
+
+4-Git gère les versions du projet tandis que GitHub permet de les héberger et de les partager en ligne.  
